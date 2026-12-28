@@ -1,0 +1,21 @@
+{
+  "models": [
+    {
+      "label": "model_a",
+      "base_url": "https://api.groq.com/openai/v1",
+      "key_env": "GROQ_API_KEY",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "label": "model_b",
+      "base_url": "https://api.groq.com/openai/v1",
+      "key_env": "GROQ_API_KEY",
+      "model": "qwen/qwen3.8-27b"
+    }
+  ],
+  "judge": {
+    "base_url": "https://api.groq.com/openai/v1",
+    "key_env": "GROQ_API_KEY",
+    "model": "openai/gpt-oss-20b"
+  }
+}
