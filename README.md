@@ -17,7 +17,7 @@ I wanted to know whether you can trust an LLM to grade Hindi health advice, beca
 - The raters agreed with each other reasonably well on usefulness (Krippendorff's alpha 0.64) and less on language (0.45). The judge agreed with them far less (weighted kappa 0.11 for usefulness, 95% interval -0.01 to 0.22, and 0.02 for language).
 - On the safe or unsafe call, the raters agreed moderately (average pairwise kappa about 0.48), so the "15 unsafe" figure is itself uncertain.
 
-Charts are in `docs/figures`, the one-page summary is `docs/slide.pdf`, and the full write-up is `docs/report.pdf`.
+The one-page summary is `docs/slide.pdf`, and the full write-up, with charts, is `docs/report.pdf`.
 
 ## One answer the judge passed
 
